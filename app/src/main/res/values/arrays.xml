@@ -1,0 +1,14 @@
+<resources>
+    <string-array name="sort_options">
+        <item>Mais recentes</item>
+        <item>Maior prioridade</item>
+        <item>Status</item>
+    </string-array>
+
+    <string-array name="priority_options">
+        <item>Alta</item>
+        <item>Media</item>
+        <item>Baixa</item>
+    </string-array>
+</resources>
+

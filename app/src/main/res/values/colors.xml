@@ -1,0 +1,11 @@
+<resources>
+    <color name="screenBackground">#EDF2F4</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surfaceMuted">#DDE5EA</color>
+    <color name="banner">#FFD9C7</color>
+    <color name="accent">#0F766E</color>
+    <color name="accentStrong">#0B5D57</color>
+    <color name="textPrimary">#1F2933</color>
+    <color name="textSecondary">#52606D</color>
+</resources>
+

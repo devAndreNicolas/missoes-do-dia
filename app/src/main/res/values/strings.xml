@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Missoes do Dia</string>
+    <string name="header_title">Missoes do Dia</string>
+    <string name="header_subtitle">Central de operacoes para controlar o que entra, sai e precisa ser concluido antes do proximo sinal.</string>
+    <string name="status_idle">Sistema pronto. Cadastre uma missao para comecar.</string>
+    <string name="panel_operator">Operador e radar</string>
+    <string name="operator_hint">Nome do operador</string>
+    <string name="label_sort">Ordenacao da lista</string>
+    <string name="label_auto_radar">Ativar radar automatico</string>
+    <string name="action_start_radar">Iniciar radar</string>
+    <string name="action_stop_radar">Parar radar</string>
+    <string name="action_signal">Enviar sinal</string>
+    <string name="action_analyze">Analisar missoes</string>
+    <string name="panel_mission_form">Cadastro de missao</string>
+    <string name="mission_title_hint">Titulo da missao</string>
+    <string name="mission_description_hint">Objetivo ou instrucoes da missao</string>
+    <string name="label_priority">Prioridade</string>
+    <string name="action_save">Salvar</string>
+    <string name="action_update">Atualizar</string>
+    <string name="action_clear">Limpar</string>
+    <string name="panel_summary">Painel de controle</string>
+    <string name="panel_missions">Fila de missoes</string>
+    <string name="empty_state">Nenhuma missao cadastrada ainda.</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_complete">Concluir</string>
+    <string name="action_reopen">Reabrir</string>
+    <string name="action_delete">Excluir</string>
+</resources>
